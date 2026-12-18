@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated artefacts (rebuilt from data/raw)
+data/processed/
+data/index/
+results/
+
+# Local settings and secrets
+.env
+.vscode/
+.idea/
