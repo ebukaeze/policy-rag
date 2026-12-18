@@ -18,9 +18,7 @@ The two organisations often disagree (unlimited time off versus federal leave ty
 ## Setup (Windows)
 
 ```powershell
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
+uv sync
 ```
 
 You also need Ollama running locally with an embedding model and a chat model pulled. The exact models are documented once the pipeline stages are in place.
